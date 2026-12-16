@@ -1,0 +1,5 @@
+'Attack.both_blocks' does not depend on any axioms
+'Attack.Query.compression' depends on axioms: [propext, Quot.sound]
+'Attack.constant_win' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Attack.Circuit.win' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Attack.Circuit.seventeen_over_thirty_two' depends on axioms: [propext, Classical.choice, Quot.sound]

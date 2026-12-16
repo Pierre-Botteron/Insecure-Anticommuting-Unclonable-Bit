@@ -1,0 +1,398 @@
+Checking verify_counterexample.py
+Exact local expectations: 3/16 3/16 3/4
+Operator expectation per key: 9/8
+Success probability for either sign: 17/32
+Additional sign checks: K = 1,...,8 passed.
+Checking verify_limit.py
+Checked pins: 0 rows: 48 columns: 48
+Checked pins: 1 rows: 123 columns: 123
+Checked pins: 2 rows: 226 columns: 226
+Checked pins: 3 rows: 252 columns: 168
+Checked pins: 4 rows: 120 columns: 50
+Constant numerator: 11751754749371893810873253516
+Residual l1 numerator: 182844609465654836467
+Common denominator: 10000000000000000000000000000
+Certified upper bound: 21751754932216503276528089983/40000000000000000000000000000
+Rounded UP to 10 decimals: 0.5437938734
+Coefficient of 1/(K-8), K>8: 1202274370806116391842472310111/10000000000000000000000000000
+Checking verify.py
+K=8: beta=3349607577/5000000000, degree 2, 8 PD blocks, 19 positive pivots, exact identity. Covers 4..8.
+K=9: beta=7167463703/10000000000, degree 2, 8 PD blocks, 19 positive pivots, exact identity. Covers 5..9.
+K=10: beta=7600755287/10000000000, degree 2, 8 PD blocks, 19 positive pivots, exact identity. Covers 6..10.
+K=11: beta=2001822981/2500000000, degree 2, 8 PD blocks, 19 positive pivots, exact identity. Covers 8..11.
+K=12: beta=4195999993/5000000000, degree 2, 8 PD blocks, 19 positive pivots, exact identity. Covers 9..12.
+K=13: beta=437921239/500000000, degree 2, 8 PD blocks, 19 positive pivots, exact identity. Covers 10..13.
+K=14: beta=910907751/1000000000, degree 2, 8 PD blocks, 19 positive pivots, exact identity. Covers 12..14.
+K=15: beta=944596607/1000000000, degree 2, 8 PD blocks, 19 positive pivots, exact identity. Covers 14..15.
+K=16: beta=9770640949/10000000000, degree 2, 8 PD blocks, 19 positive pivots, exact identity. Covers 16..16.
+K=17: beta=1498593769/2000000000, degree 3, 14 PD blocks, 104 positive pivots, exact identity. Covers 10..17.
+K=18: beta=3823157957/5000000000, degree 3, 14 PD blocks, 104 positive pivots, exact identity. Covers 11..18.
+K=19: beta=30437551/39062500, degree 3, 14 PD blocks, 104 positive pivots, exact identity. Covers 12..19.
+K=20: beta=1586148723/2000000000, degree 3, 14 PD blocks, 104 positive pivots, exact identity. Covers 13..20.
+K=21: beta=403160649/500000000, degree 3, 14 PD blocks, 104 positive pivots, exact identity. Covers 14..21.
+K=22: beta=8189991819/10000000000, degree 3, 14 PD blocks, 104 positive pivots, exact identity. Covers 15..22.
+K=23: beta=519481597/625000000, degree 3, 14 PD blocks, 104 positive pivots, exact identity. Covers 16..23.
+K=24: beta=8428754151/10000000000, degree 3, 14 PD blocks, 104 positive pivots, exact identity. Covers 18..24.
+K=25: beta=4270878759/5000000000, degree 3, 14 PD blocks, 104 positive pivots, exact identity. Covers 19..25.
+K=26: beta=8651215417/10000000000, degree 3, 14 PD blocks, 104 positive pivots, exact identity. Covers 20..26.
+K=27: beta=4378779781/5000000000, degree 3, 14 PD blocks, 104 positive pivots, exact identity. Covers 21..27.
+K=28: beta=276908851/312500000, degree 3, 14 PD blocks, 104 positive pivots, exact identity. Covers 22..28.
+K=29: beta=280060997/312500000, degree 3, 14 PD blocks, 104 positive pivots, exact identity. Covers 24..29.
+K=30: beta=566267957/625000000, degree 3, 14 PD blocks, 104 positive pivots, exact identity. Covers 25..30.
+K=31: beta=1144524657/1250000000, degree 3, 14 PD blocks, 104 positive pivots, exact identity. Covers 26..31.
+K=32: beta=9249804443/10000000000, degree 3, 14 PD blocks, 104 positive pivots, exact identity. Covers 28..32.
+K=33: beta=9341233403/10000000000, degree 3, 14 PD blocks, 104 positive pivots, exact identity. Covers 29..33.
+K=34: beta=18861239/20000000, degree 3, 14 PD blocks, 104 positive pivots, exact identity. Covers 31..34.
+K=35: beta=9518089273/10000000000, degree 3, 14 PD blocks, 104 positive pivots, exact identity. Covers 32..35.
+K=36: beta=1200471367/1250000000, degree 3, 14 PD blocks, 104 positive pivots, exact identity. Covers 34..36.
+K=37: beta=9687703849/10000000000, degree 3, 14 PD blocks, 104 positive pivots, exact identity. Covers 35..37.
+K=38: beta=977003859/1000000000, degree 3, 14 PD blocks, 104 positive pivots, exact identity. Covers 37..38.
+K=39: beta=4925424413/5000000000, degree 3, 14 PD blocks, 104 positive pivots, exact identity. Covers 38..39.
+K=40: beta=248255573/250000000, degree 3, 14 PD blocks, 104 positive pivots, exact identity. Covers 40..40.
+K=41: beta=1/1, degree 4, 10 PD blocks, 152 positive pivots, exact identity. Covers 41..41.
+K=42: beta=1/1, degree 4, 10 PD blocks, 216 positive pivots, exact identity. Covers 42..42.
+K=43: beta=1/1, degree 4, 10 PD blocks, 216 positive pivots, exact identity. Covers 43..43.
+K=44: beta=1/1, degree 4, 10 PD blocks, 216 positive pivots, exact identity. Covers 44..44.
+K=51: beta=4651198097/5000000000, degree 4, 24 PD blocks, 610 positive pivots, exact identity. Covers 45..51.
+K=57: beta=9544101321/10000000000, degree 4, 24 PD blocks, 610 positive pivots, exact identity. Covers 52..57.
+K=61: beta=2423064911/2500000000, degree 4, 24 PD blocks, 610 positive pivots, exact identity. Covers 58..61.
+K=64: beta=1959536031/2000000000, degree 4, 24 PD blocks, 610 positive pivots, exact identity. Covers 62..64.
+K=65: beta=9831841561/10000000000, degree 4, 24 PD blocks, 610 positive pivots, exact identity. Covers 63..65.
+K=67: beta=395953233/400000000, degree 4, 24 PD blocks, 610 positive pivots, exact identity. Covers 66..67.
+K=68: beta=993169021/1000000000, degree 4, 24 PD blocks, 610 positive pivots, exact identity. Covers 68..68.
+K=69: beta=4982074223/5000000000, degree 4, 24 PD blocks, 610 positive pivots, exact identity. Covers 69..69.
+K=70: beta=399848861/400000000, degree 4, 24 PD blocks, 610 positive pivots, exact identity. Covers 70..70.
+K=71: beta=1246154601/1250000000, degree 5, 24 PD blocks, 910 positive pivots, exact identity. Covers 71..71.
+K=72: beta=1999121887/2000000000, degree 5, 24 PD blocks, 910 positive pivots, exact identity. Covers 72..72.
+K=73: beta=9991499011/10000000000, degree 5, 24 PD blocks, 1050 positive pivots, exact identity. Covers 73..73.
+K=74: beta=9969011461/10000000000, degree 5, 24 PD blocks, 1210 positive pivots, exact identity. Covers 74..74.
+K=75: beta=2499622289/2500000000, degree 5, 24 PD blocks, 1210 positive pivots, exact identity. Covers 75..75.
+K=76: beta=2496739131/2500000000, degree 5, 24 PD blocks, 1332 positive pivots, exact identity. Covers 76..76.
+Certified continuously from 8 through 76
+Checking degrees.py
+K=17: degree 2 excluded by strict separation.
+K=18: degree 2 excluded by strict separation.
+K=19: degree 2 excluded by strict separation.
+K=20: degree 2 excluded by strict separation.
+K=21: degree 2 excluded by strict separation.
+K=22: degree 2 excluded by strict separation.
+K=23: degree 2 excluded by strict separation.
+K=24: degree 2 excluded by strict separation.
+K=25: degree 2 excluded by strict separation.
+K=26: degree 2 excluded by strict separation.
+K=27: degree 2 excluded by strict separation.
+K=28: degree 2 excluded by strict separation.
+K=29: degree 2 excluded by strict separation.
+K=30: degree 2 excluded by strict separation.
+K=31: degree 2 excluded by strict separation.
+K=32: degree 2 excluded by strict separation.
+K=33: degree 2 excluded by strict separation.
+K=34: degree 2 excluded by strict separation.
+K=35: degree 2 excluded by strict separation.
+K=36: degree 2 excluded by strict separation.
+K=37: degree 2 excluded by strict separation.
+K=38: degree 2 excluded by strict separation.
+K=39: degree 2 excluded by strict separation.
+K=40: degree 2 excluded by strict separation.
+K=41: degree 3 excluded by strict separation.
+K=42: degree 3 excluded by strict separation.
+K=43: degree 3 excluded by strict separation.
+K=44: degree 3 excluded by strict separation.
+K=45: degree 3 excluded by strict separation.
+K=46: degree 3 excluded by strict separation.
+K=47: degree 3 excluded by strict separation.
+K=48: degree 3 excluded by strict separation.
+K=49: degree 3 excluded by strict separation.
+K=50: degree 3 excluded by strict separation.
+K=51: degree 3 excluded by strict separation.
+K=52: degree 3 excluded by strict separation.
+K=53: degree 3 excluded by strict separation.
+K=54: degree 3 excluded by strict separation.
+K=55: degree 3 excluded by strict separation.
+K=56: degree 3 excluded by strict separation.
+K=57: degree 3 excluded by strict separation.
+K=58: degree 3 excluded by strict separation.
+K=59: degree 3 excluded by strict separation.
+K=60: degree 3 excluded by strict separation.
+K=61: degree 3 excluded by strict separation.
+K=62: degree 3 excluded by strict separation.
+K=63: degree 3 excluded by strict separation.
+K=64: degree 3 excluded by strict separation.
+K=65: degree 3 excluded by strict separation.
+K=66: degree 3 excluded by strict separation.
+K=67: degree 3 excluded by strict separation.
+K=68: degree 3 excluded by strict separation.
+K=69: degree 3 excluded by strict separation.
+K=70: degree 3 excluded by strict separation.
+Checking separate.py
+K=71: degree 4 excluded by strict separation.
+K=72: degree 4 excluded by strict separation.
+K=73: degree 4 excluded by strict separation.
+K=74: degree 4 excluded by strict separation.
+K=75: degree 4 excluded by strict separation.
+K=76: degree 4 excluded by strict separation.
+Checking the collective attack
+norm estimates 7.922551503725117e-13 2.364005136576779
+norm estimates 7.922551503725117e-13 2.331044582187765
+norm estimates 5.861977570020827e-13 2.693039222612164
+K = 205
+base, gain, two-site cost, Taylor cost in W units
+-0.07876912542187912 0.11959092510524513 0.02209823035668255 0.00957435197551852
+p lower, W excess lower (rounded for display) 0.5349326723706145 0.009149217351164935
+PASS
+K = 206
+base, gain, two-site cost, Taylor cost in W units
+-0.023429009914644715 0.11961183374615586 0.02199381130875983 0.009540172556930392
+p lower, W excess lower (rounded for display) 0.5349151080446365 0.06464883996582092
+PASS
+K = 207
+base, gain, two-site cost, Taylor cost in W units
+0.032079143026838376 0.11963254275761842 0.021890374074325942 0.009506315419856012
+p lower, W excess lower (rounded for display) 0.5348977103093799 0.12031499629027484
+PASS
+K = 208
+base, gain, two-site cost, Taylor cost in W units
+0.08775412473478977 0.11965305498498215 0.021787904875821943 0.009472775836410548
+p lower, W excess lower (rounded for display) 0.5348804768061531 0.17614649900753943
+PASS
+K = 209
+base, gain, two-site cost, Taylor cost in W units
+0.14359474093728794 0.11967337321980914 0.02168639019217417 0.00943954917163402
+p lower, W excess lower (rounded for display) 0.5348634052205684 0.2321421747932889
+PASS
+K = 210
+base, gain, two-site cost, Taylor cost in W units
+0.19959981154744327 0.11969350020113848 0.021585816752855768 0.009406630881217687
+p lower, W excess lower (rounded for display) 0.5348464932815398 0.2883008641145083
+PASS
+K = 211
+base, gain, two-site cost, Taylor cost in W units
+0.2557681703824755 0.11971343861688571 0.021486171532112373 0.009374016509289602
+p lower, W excess lower (rounded for display) 0.5348297387602202 0.3446214209579592
+PASS
+K = 212
+base, gain, two-site cost, Taylor cost in W units
+0.3120986649792603 0.11973319110416246 0.02138744174334667 0.009341701686278427
+p lower, W excess lower (rounded for display) 0.5348131394690753 0.40110271265379766
+PASS
+K = 213
+base, gain, two-site cost, Taylor cost in W units
+0.3685901563489158 0.11975276025179754 0.02128961483365682 0.009309682126816524
+p lower, W excess lower (rounded for display) 0.5347966932609074 0.45774361964023996
+PASS
+K = 214
+base, gain, two-site cost, Taylor cost in W units
+0.42524151876673427 0.11977214860054185 0.021192678478523776 0.009277953627729086
+p lower, W excess lower (rounded for display) 0.53478039802794 0.5145430352610233
+PASS
+K = 215
+base, gain, two-site cost, Taylor cost in W units
+0.4820516395486842 0.11979135864449741 0.02109662057664285 0.00924651206606274
+p lower, W excess lower (rounded for display) 0.5347642517009079 0.571499865550476
+PASS
+K = 216
+base, gain, two-site cost, Taylor cost in W units
+0.5390194188321445 0.11981039283199903 0.021001429244894933 0.00921535339717676
+p lower, W excess lower (rounded for display) 0.5347482522481716 0.6286130290220718
+PASS
+K = 217
+base, gain, two-site cost, Taylor cost in W units
+0.5961437693950254 0.11982925356686133 0.020907092813453 0.009184473652890756
+p lower, W excess lower (rounded for display) 0.534732397674894 0.685881456495543
+PASS
+K = 218
+base, gain, two-site cost, Taylor cost in W units
+0.6534236164447408 0.11984794320916303 0.020813599821019702 0.009153868939679757
+p lower, W excess lower (rounded for display) 0.5347166860222019 0.7433040908932044
+PASS
+K = 219
+base, gain, two-site cost, Taylor cost in W units
+0.7108578974063597 0.11986646407655123 0.02072093901019193 0.009123535436923314
+p lower, W excess lower (rounded for display) 0.5347011153663622 0.8008798870357957
+PASS
+K = 220
+base, gain, two-site cost, Taylor cost in W units
+0.7684455617459307 0.11988481844473037 0.02062909932294844 0.009093469395206749
+p lower, W excess lower (rounded for display) 0.5346856838180172 0.8586078114725059
+PASS
+K = 221
+base, gain, two-site cost, Taylor cost in W units
+0.8261855707637936 0.1199030085489021 0.020538069896256738 0.009063667134656877
+p lower, W excess lower (rounded for display) 0.5346703895214013 0.9164868422817821
+PASS
+K = 222
+base, gain, two-site cost, Taylor cost in W units
+0.8840768974305175 0.1199210365843275 0.020447840057795586 0.009034125043341975
+p lower, W excess lower (rounded for display) 0.5346552306536221 0.9745159689137075
+PASS
+K = 223
+base, gain, two-site cost, Taylor cost in W units
+0.9421185261863834 0.11993890470741078 0.02035839932178955 0.009004839575701619
+p lower, W excess lower (rounded for display) 0.5346402054239153 1.032694191996303
+PASS
+K = 224
+base, gain, two-site cost, Taylor cost in W units
+1.0003094527720624 0.11995661503635699 0.020269737384952243 0.008975807251028717
+p lower, W excess lower (rounded for display) 0.5346253120729508 1.0910205231724386
+PASS
+K = 225
+base, gain, two-site cost, Taylor cost in W units
+1.058648684044215 0.11997416965221193 0.020181844122534917 0.008947024651987311
+p lower, W excess lower (rounded for display) 0.5346105488721354 1.1494939849219048
+PASS
+K = 226
+base, gain, two-site cost, Taylor cost in W units
+1.1171352378250308 0.11999157059956064 0.020094709584477254 0.00891848842317178
+p lower, W excess lower (rounded for display) 0.5345959141229677 1.2081136104169423
+PASS
+K = 227
+base, gain, two-site cost, Taylor cost in W units
+1.1757681427038298 0.12000881988738486 0.020008323991657282 0.008890195269710039
+p lower, W excess lower (rounded for display) 0.5345814061563531 1.2668784433298472
+PASS
+K = 228
+base, gain, two-site cost, Taylor cost in W units
+1.2345464378944755 0.12002591948971236 0.019922677732237444 0.008862141955897422
+p lower, W excess lower (rounded for display) 0.5345670233319946 1.325787537696053
+PASS
+K = 229
+base, gain, two-site cost, Taylor cost in W units
+1.2934691730625985 0.12004287134656576 0.019837761358103983 0.008834325303872802
+p lower, W excess lower (rounded for display) 0.5345527640377623 1.3848399577471875
+PASS
+K = 230
+base, gain, two-site cost, Taylor cost in W units
+1.352535408188077 0.1200596773644694 0.019753565581396817 0.00880674219232593
+p lower, W excess lower (rounded for display) 0.5345386266891141 1.4440347777788236
+PASS
+K = 231
+base, gain, two-site cost, Taylor cost in W units
+1.411744213372893 0.12007633941739962 0.019670081271127314 0.008779389555242906
+p lower, W excess lower (rounded for display) 0.5345246097284689 1.5033710819639226
+PASS
+K = 232
+base, gain, two-site cost, Taylor cost in W units
+1.4710946687134934 0.1200928593472829 0.019587299449881312 0.008752264380683094
+p lower, W excess lower (rounded for display) 0.5345107116246615 1.5628479642302118
+PASS
+K = 233
+base, gain, two-site cost, Taylor cost in W units
+1.5305858641624899 0.12010923896480162 0.01950521129060493 0.008725363709588416
+p lower, W excess lower (rounded for display) 0.5344969308723977 1.6224645281270982
+PASS
+K = 234
+base, gain, two-site cost, Taylor cost in W units
+1.5902168993398933 0.12012548005003501 0.019423808113470727 0.008698684634623137
+p lower, W excess lower (rounded for display) 0.5344832659916651 1.6822198866418345
+PASS
+K = 235
+base, gain, two-site cost, Taylor cost in W units
+1.649986883442596 0.12014158435299152 0.0193430813828219 0.008672224299046485
+p lower, W excess lower (rounded for display) 0.5344697155272612 1.742113162113719
+PASS
+K = 236
+base, gain, two-site cost, Taylor cost in W units
+1.7098949350533794 0.12015755359440397 0.019263022704192258 0.008645979895614027
+p lower, W excess lower (rounded for display) 0.5344562780482229 1.802143486047977
+PASS
+K = 237
+base, gain, two-site cost, Taylor cost in W units
+1.769940182047871 0.12017338946621703 0.019183623821399768 0.008619948665505339
+p lower, W excess lower (rounded for display) 0.5344429521473718 1.862309999027183
+PASS
+K = 238
+base, gain, two-site cost, Taylor cost in W units
+1.8301217614098306 0.12018909363227116 0.01910487661371161 0.008594127897278201
+p lower, W excess lower (rounded for display) 0.5344297364407712 1.922611850531112
+PASS
+K = 239
+base, gain, two-site cost, Taylor cost in W units
+1.8904388191526424 0.1202046677288054 0.019026773093078632 0.008568514925860216
+p lower, W excess lower (rounded for display) 0.5344166295673045 1.983048198862509
+PASS
+K = 240
+base, gain, two-site cost, Taylor cost in W units
+1.9508905101381202 0.12022011336513261 0.018949305401437303 0.008543107131549592
+p lower, W excess lower (rounded for display) 0.5344036301881558 2.0436182109702656
+PASS
+K = 241
+base, gain, two-site cost, Taylor cost in W units
+2.0114759979877594 0.12023543212400753 0.018872465808077197 0.008517901939056143
+p lower, W excess lower (rounded for display) 0.5343907369863949 2.1043210623646336
+PASS
+K = 242
+base, gain, two-site cost, Taylor cost in W units
+2.0721944549194458 0.12025062556242352 0.01879624670707217 0.008492896816558975
+p lower, W excess lower (rounded for display) 0.5343779486664941 2.165155936958238
+PASS
+K = 243
+base, gain, two-site cost, Taylor cost in W units
+2.133045061661008 0.12026569521194831 0.01872064061477346 0.00846808927478833
+p lower, W excess lower (rounded for display) 0.5343652639539334 2.226122026983395
+PASS
+K = 244
+base, gain, two-site cost, Taylor cost in W units
+2.1940270073104795 0.12028064257925401 0.01864564016736298 0.008443476866136144
+p lower, W excess lower (rounded for display) 0.534352681594757 2.2872185328562344
+PASS
+K = 245
+base, gain, two-site cost, Taylor cost in W units
+2.2551394891980205 0.1202954691467329 0.01857123811846506 0.008419057183780639
+p lower, W excess lower (rounded for display) 0.5343402003551424 2.3484446630425078
+PASS
+K = 246
+base, gain, two-site cost, Taylor cost in W units
+2.316381712820104 0.12031017637281737 0.018497427336815114 0.008394827860840557
+p lower, W excess lower (rounded for display) 0.5343278190210483 2.4097996339952656
+PASS
+K = 247
+base, gain, two-site cost, Taylor cost in W units
+2.377752891661943 0.12032476569268362 0.018424200803983583 0.008370786569543015
+p lower, W excess lower (rounded for display) 0.5343155363977576 2.4712826699811
+PASS
+K = 248
+base, gain, two-site cost, Taylor cost in W units
+2.439252247132969 0.12033923851851981 0.01835155161215365 0.008346931020420294
+p lower, W excess lower (rounded for display) 0.5343033513095425 2.532893003018915
+PASS
+K = 249
+base, gain, two-site cost, Taylor cost in W units
+2.5008790084492034 0.12035359623999246 0.018279472961951277 0.008323258961520502
+p lower, W excess lower (rounded for display) 0.5342912625992818 2.5946298727657244
+PASS
+K = 250
+base, gain, two-site cost, Taylor cost in W units
+2.5626324124853332 0.1203678402248591 0.01820795816032608 0.008299768177635811
+p lower, W excess lower (rounded for display) 0.534279269128056 2.6564925263722303
+PASS
+K = 251
+base, gain, two-site cost, Taylor cost in W units
+2.624511703727432 0.12038197181925395 0.01813700061848172 0.00827645648956092
+p lower, W excess lower (rounded for display) 0.534267369774849 2.718480218438643
+PASS
+K = 252
+base, gain, two-site cost, Taylor cost in W units
+2.686516134113578 0.12039599234806049 0.018066593849854436 0.008253321753352525
+p lower, W excess lower (rounded for display) 0.5342555634361443 2.7805922108584316
+PASS
+K = 253
+base, gain, two-site cost, Taylor cost in W units
+2.7486449629703382 0.12040990311563719 0.017996731468138374 0.008230361859622557
+p lower, W excess lower (rounded for display) 0.5342438490256245 2.8428277727582145
+PASS
+K = 254
+base, gain, two-site cost, Taylor cost in W units
+2.810897456892028 0.12042370540576461 0.01792740718535656 0.008207574732840502
+p lower, W excess lower (rounded for display) 0.534232225473817 2.9051861803795953
+PASS
+K = 255
+base, gain, two-site cost, Taylor cost in W units
+2.8732728896431023 0.1204374004823911 0.017858614809976185 0.008184958330652362
+p lower, W excess lower (rounded for display) 0.5342206917277721 2.9676667169848647
+PASS
+K = 256
+base, gain, two-site cost, Taylor cost in W units
+2.9357705420568387 0.12045098958990841 0.017790348245067075 0.008162510643218964
+p lower, W excess lower (rounded for display) 0.5342092467507407 3.030268672758461
+PASS
+All requested arithmetic checks passed.
