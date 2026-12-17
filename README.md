@@ -1,6 +1,6 @@
 # The Anticommuting Candidate for Unclonable Encryption Is Insecure
 
-Verification files for the paper by Pierre Botteron.
+Verification files for the paper by Pierre Botteron ([arXiv:2612.27196](https://arxiv.org/abs/2612.27196)).
 
 For any number K of pairwise anticommuting observables, a fixed splitting channel wins with probability 17/32 on every key and each plaintext. The split is chosen before the key is revealed. The small calculation and the proof of the lift are independent of the computer-assisted results for the first failure of Conjecture 1.
 
@@ -69,3 +69,19 @@ The files degrees/mK.json and the six functional files named in separate.py give
 In collective/inputs.npz the final coordinate holds real and imaginary integer parts in units of 2^(-48). The order is (bit, d-index, r-index) on both registers with d = 8 and r = 5. The arrays p,q,U,V,R,H,L specify the data in Appendix C before normalization, polar correction, projection and centering. H is stored by control bit. All decisions use integers or fractions. Decimal values in the log are for display. The input bound 2^53 on each coordinate and at most 2^19 complex products per entry give a signed accumulator of magnitude at most 2^126 before rounding. The kernel checks the output range before conversion to int64.
 
 The certificates and strategy data suffice to verify the results without repeating the numerical search.
+
+## Citation
+
+If you use these verification files, please cite the paper.
+
+```bibtex
+@misc{botteron2026anticommuting,
+  author        = {Botteron, Pierre},
+  title         = {{The Anticommuting Candidate for Unclonable Encryption Is Insecure}},
+  year          = {2026},
+  eprint        = {2612.27196},
+  archivePrefix = {arXiv},
+  primaryClass  = {quant-ph},
+  url           = {https://arxiv.org/abs/2612.27196}
+}
+```
